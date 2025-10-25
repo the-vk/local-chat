@@ -1,0 +1,6 @@
+{
+    "python.defaultInterpreterPath": "C:\\Users\\andre\\AppData\\Local\\mise\\installs\\python\\3.13.2\\python.exe",
+    "debug.javascript.defaultRuntimeExecutable": {
+        "pwa-node": "c:\\users\\andre\\appdata\\local\\mise\\shims\\node"
+    }
+}
